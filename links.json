@@ -1,8 +1,7 @@
 [
-  { "icone": "🛍️", "titulo": "Cupom da Semana", "url": "https://shopee.com.br/" },
-  { "icone": "🔥", "titulo": "Achadinhos em Promoção", "url": "https://shopee.com.br/" },
-  { "icone": "📦", "titulo": "Ofertas do Dia", "url": "https://shopee.com.br/" },
-  { "icone": "📱", "titulo": "Meu Instagram", "url": "https://instagram.com/cupomzinshopee" },
-  { "icone": "🎵", "titulo": "Meu TikTok", "url": "https://tiktok.com/@cupomzinshopee" },
-  { "icone": "💬", "titulo": "Grupo no WhatsApp", "url": "https://chat.whatsapp.com/" }
+  {
+    "icone": "😍",
+    "titulo": "Primeiro achadinho",
+    "url": "https://s.shopee.com.br/9fJuzKqzZI"
+  }
 ]
