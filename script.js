@@ -16,10 +16,10 @@ async function carregarLinks() {
       return;
     }
 
-    lista.innerHTML = links.map(({ titulo, url }) => `
+    lista.innerHTML = links.map(({ titulo, url, icone }) => `
       <li>
         <a class="link-button" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">
-          ${escapeHtml(titulo)}
+          ${icone ? escapeHtml(icone) + ' ' : ''}${escapeHtml(titulo)}
         </a>
       </li>
     `).join('');

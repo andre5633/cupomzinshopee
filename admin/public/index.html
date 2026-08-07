@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel · Cupomzin Shopee</title>
+  <link rel="stylesheet" href="/site-style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <div class="admin">
+    <header class="admin-header">
+      <div>
+        <h1>Painel do Cupomzin Shopee</h1>
+        <p>Edite os links da bio, reordene, e publique direto pro Cloudflare.</p>
+      </div>
+      <span id="status-badge" class="status-badge">verificando…</span>
+    </header>
+
+    <main class="admin-main">
+      <section class="editor">
+        <div id="link-editor" class="link-editor"></div>
+        <button id="add-link" type="button" class="btn btn--ghost">+ Adicionar link</button>
+
+        <div class="publish-bar">
+          <label for="commit-message">Mensagem do commit (opcional)</label>
+          <input id="commit-message" type="text" placeholder="Atualiza links da bio">
+          <div class="publish-bar__actions">
+            <button id="save-local" type="button" class="btn btn--secondary">💾 Salvar</button>
+            <button id="publish" type="button" class="btn btn--primary">🚀 Salvar e publicar</button>
+          </div>
+          <pre id="log" class="log" hidden></pre>
+        </div>
+      </section>
+
+      <aside class="preview">
+        <p class="preview__label">Como fica na bio</p>
+        <div class="phone">
+          <main class="page">
+            <div class="avatar">
+              <div class="avatar__bag">
+                <div class="avatar__handle"></div>
+                <div class="avatar__dots"><span></span><span></span></div>
+              </div>
+            </div>
+            <h1 class="name">cupomzin</h1>
+            <span class="badge">shopee</span>
+            <p class="bio">achei, testei e amei ✨<br>cupons e achadinhos da Shopee, todo dia</p>
+            <ul id="preview-list" class="link-list"></ul>
+          </main>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <template id="link-row-template">
+    <div class="link-row" draggable="true">
+      <div class="link-row__handle" title="Arraste para reordenar">⠿</div>
+      <div class="link-row__fields">
+        <input class="field-icone" type="text" maxlength="4" placeholder="🛍️" aria-label="Ícone (emoji)">
+        <input class="field-titulo" type="text" placeholder="Título do link" aria-label="Título">
+        <input class="field-url" type="url" placeholder="https://..." aria-label="URL">
+      </div>
+      <div class="link-row__actions">
+        <button type="button" class="icon-btn move-up" title="Mover para cima">▲</button>
+        <button type="button" class="icon-btn move-down" title="Mover para baixo">▼</button>
+        <button type="button" class="icon-btn remove" title="Remover">🗑️</button>
+      </div>
+    </div>
+  </template>
+
+  <script src="admin.js"></script>
+</body>
+</html>
